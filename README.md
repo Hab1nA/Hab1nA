@@ -48,7 +48,7 @@
 
 ### 01 / AEROSPACE
 
-<sub>把飞行器，当成一个系统来学</sub>
+<sub>把飞行器，当成一个系统来学。</sub>
 
 <table align="center">
   <tr>
@@ -75,7 +75,7 @@
 
 ### 02 / SELECTED DOSSIERS
 
-<sub>四个正在运行的系统</sub>
+<sub>四个正在运行的系统：</sub>
 
 <p align="center">
   <a href="https://hab1na.github.io/#project-autofluid">
@@ -121,7 +121,7 @@
 
 ### 04 / CONTRIBUTION SKYLINE
 
-<sub>过去 12 个月的提交，长成一座城</sub>
+<sub>过去 12 个月的提交：</sub>
 
 <p align="center">
   <img src="profile-3d-contrib/skyline.svg" width="100%" alt="过去 12 个月的 3D 贡献天际线">
@@ -165,7 +165,7 @@
 
 ### 06 / OFF-DUTY
 
-<sub>轨道之外：肩背键盘、KSP，以及一些不务正业的练习。</sub>
+<sub>项目之外：肩背键盘、KSP，以及一些不务正业的练习。</sub>
 
 <p align="center">
   <img src="https://hab1na.github.io/assets/ksp/ksp-orbit.jpg" width="400" alt="KSP 轨道截图">
