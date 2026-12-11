@@ -19,6 +19,18 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             assets/snake-dark.svg?color_snake=#ff6a35&color_dots=#1b2426,#4a2a1e,#8a3418,#d64a1e,#ff875c
+      - name: Add dark panel background
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          p = pathlib.Path('assets/snake-dark.svg')
+          s = p.read_text(encoding='utf-8')
+          m = re.search(r'viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', s)
+          if m and '<rect' not in s[:600]:
+              x, y, w, h = m.groups()
+              s = re.sub(r'(<svg\b[^>]*>)', rf'\1<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#0c1113"/>', s, count=1)
+              p.write_text(s, encoding='utf-8')
+          PY
       - name: Commit generated snake
         run: |
           git config user.name "github-actions[bot]"
