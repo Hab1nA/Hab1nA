@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-3d-contrib/skyline.svg",
+  "backgroundColor": "#0c1113",
+  "foregroundColor": "#f1e6d2",
+  "strongColor": "#ff6a35",
+  "weakColor": "#4a4f4c",
+  "radarColor": "#63cdbd",
+  "growingAnimation": true,
+  "contribColors": ["#1b2426", "#4a2a1e", "#8a3418", "#d64a1e", "#ff875c"]
+}
