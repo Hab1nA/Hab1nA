@@ -12,13 +12,42 @@ jobs:
   skyline:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Generate 3D contribution skyline
-        uses: yoshi389111/github-profile-3d-contrib@latest
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/skyline.json
+      - name: Trim pie chart and star counts
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          ET.register_namespace('', 'http://www.w3.org/2000/svg')
+          p = Path('profile-3d-contrib/skyline.svg')
+          tree = ET.parse(p)
+          root = tree.getroot()
+
+          def tag(e):
+              return e.tag.split('}')[-1]
+
+          for ch in list(root):
+              text = ''.join(ch.itertext())
+              if tag(ch) == 'g' and 'Python' in text and 'JavaScript' in text and 'contributions' not in text:
+                  root.remove(ch)
+                  break
+
+          for ch in list(root):
+              text = ''.join(ch.itertext())
+              if tag(ch) == 'g' and 'contributions' in text:
+                  for extra in list(ch)[2:]:
+                      ch.remove(extra)
+                  break
+
+          tree.write(p, encoding='utf-8', xml_declaration=False)
+          PY
       - name: Commit generated skyline
         run: |
           git config user.name "github-actions[bot]"
