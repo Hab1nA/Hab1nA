@@ -50,11 +50,28 @@
 
 <sub>把飞行器，当成一个系统来学。</sub>
 
-| <code>01</code> AEROSPACE | <code>02</code> AGENT SYSTEMS | <code>03</code> AUDIO &amp; WEB |
-|:--|:--|:--|
-| [**AutoFluid Simulation**](https://hab1na.github.io/#project-autofluid)<br><sub>让上百个喷注器构型自己跑完 CFD</sub> | [**AEGIS**](https://hab1na.github.io/#project-aegis)<br><sub>冻结权重，进化 harness</sub> | [**Cube Setlist Manager**](https://hab1na.github.io/#project-cube)<br><sub>把整场演出收进一块控制台</sub> |
-| [**Rocket Engine Design Review**](https://hab1na.github.io/#project-review)<br><sub>把液体火箭发动机装进一页笔记</sub> | [**dsh-solver-guard**](https://hab1na.github.io/#project-guard)<br><sub>六道门，让违规提交做不到</sub> | [**Web DAW**](https://hab1na.github.io/#project-daw)<br><sub>浏览器里的乐队排练室</sub> |
-| [**空天运输飞行器概念方案**](https://hab1na.github.io/#aerospace)<br><sub>从概念方案到 CAD 渲染</sub> | [**dsh-subagent-supervisor**](https://hab1na.github.io/#project-supervisor)<br><sub>主代理的监工台</sub> | [**毕业去向地图**](https://hab1na.github.io/#project-map)<br><sub>把一届人的去向钉在地图上</sub> |
+<table align="center">
+  <tr>
+    <th align="left" width="245"><code>01</code> AEROSPACE</th>
+    <th align="left" width="245"><code>02</code> AGENT SYSTEMS</th>
+    <th align="left" width="245"><code>03</code> AUDIO &amp; WEB</th>
+  </tr>
+  <tr>
+    <td width="245"><a href="https://hab1na.github.io/#project-autofluid"><strong>AutoFluid Simulation</strong></a><br><sub>让上百个喷注器构型自己跑完 CFD</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-aegis"><strong>AEGIS</strong></a><br><sub>冻结权重，进化 harness</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-cube"><strong>Cube Setlist Manager</strong></a><br><sub>把整场演出收进一块控制台</sub></td>
+  </tr>
+  <tr>
+    <td width="245"><a href="https://hab1na.github.io/#project-review"><strong>Rocket Engine Design Review</strong></a><br><sub>把液体火箭发动机装进一页笔记</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-guard"><strong>dsh-solver-guard</strong></a><br><sub>六道门，让违规提交做不到</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-daw"><strong>Web DAW</strong></a><br><sub>浏览器里的乐队排练室</sub></td>
+  </tr>
+  <tr>
+    <td width="245"><a href="https://hab1na.github.io/#aerospace"><strong>空天运输飞行器概念方案</strong></a><br><sub>从概念方案到 CAD 渲染</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-supervisor"><strong>dsh-subagent-supervisor</strong></a><br><sub>主代理的监工台</sub></td>
+    <td width="245"><a href="https://hab1na.github.io/#project-map"><strong>毕业去向地图</strong></a><br><sub>把一届人的去向钉在地图上</sub></td>
+  </tr>
+</table>
 
 ### 02 / SELECTED DOSSIERS
 
