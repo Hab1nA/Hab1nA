@@ -179,7 +179,7 @@
 
 <br>
 
-I'm **Kaizhou Xie** ([@Hab1nA](https://github.com/Hab1nA)), an undergraduate in Aerospace Science and Technology at Beihang University (BUAA) and a member of the Beihang University Rocketry Society.
+I'm **Kaizhou Xie** ([@Hab1nA](https://github.com/Hab1nA)), an undergraduate in Aerospace Science and Technology at Beihang University (BUAA) and a member of the Little Rocket Club of the Beihang University Astronautics Association.
 
 Most of my projects start from a concrete annoyance: a live set needs songs in order, a batch of configurations needs to finish CFD, an agent needs evidence before it is allowed to evolve. I break the flow into a state machine first, then let evidence decide the next step — automate what can be automated, build a tool for what cannot, keep a trace for what can be verified, and state the boundary for what cannot.
 
