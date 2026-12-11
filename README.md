@@ -13,12 +13,12 @@
 
 <p align="center">
   <em>Я хотел быть космонавтом.</em><br>
-  <sub>我曾想当宇航员。现在我在北航学航空宇航，也把系统做成能跑的东西。</sub>
+  <sub>北京航空航天大学 航空宇航科学与技术 在读本科生</sub>
 </p>
 
 ---
 
-我是**谢铠舟**（Kaizhou Xie / [@Hab1nA](https://github.com/Hab1nA)），北京航空航天大学航空宇航科学与技术专业在读，[北航火箭社](https://github.com/Beihang-University-Rocketry-Society)成员。
+我是**谢铠舟**（Kaizhou Xie / [@Hab1nA](https://github.com/Hab1nA)），北京航空航天大学航空宇航科学与技术专业在读，[宇航协会小火箭俱乐部](https://github.com/Beihang-University-Rocketry-Society)成员。
 
 我的项目大多从一个具体的麻烦开始：一场演出要按顺序切歌，一批构型要跑完 CFD，一个 Agent 需要证据来决定自己能不能进化。我习惯先把流程拆成状态机，再让证据决定下一步——能自动化的交给流水线，不能自动化的做成工具；能验证的留下 trace，不能验证的明确写出边界。
 
