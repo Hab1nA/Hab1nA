@@ -24,9 +24,25 @@
 
 > **“权重决定潜力，harness 决定能力。”** — AEGIS / 2026
 
-| <sub>ID / HAB-1NA</sub> | <sub>REV. 2026.12</sub> |
-|:--|:--|
-| <img src="https://hab1na.github.io/assets/identity/live-keytar.jpg" width="190" alt="演出中的猫耳连帽衫乐手与肩背键盘"> | **谢铠舟 / Kaizhou Xie**<br><sub>北京航空航天大学 · 航空宇航科学与技术</sub><br><br>**BASE** 北京 · 海淀<br>**FOCUS** 自动化仿真 / Agent harness / 工程工具<br>**STATUS** `BUILDING`<br>**ARCHIVE** [hab1na.github.io](https://hab1na.github.io/) |
+<table align="center">
+  <tr>
+    <th align="left" width="220"><sub>ID / HAB-1NA</sub></th>
+    <th align="left"><sub>REV. 2026.12</sub></th>
+  </tr>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <img src="https://hab1na.github.io/assets/identity/live-keytar.jpg" width="190" alt="演出中的猫耳连帽衫乐手与肩背键盘">
+    </td>
+    <td valign="middle">
+      <strong>谢铠舟 / Kaizhou Xie</strong><br>
+      <sub>北京航空航天大学 · 航空宇航科学与技术</sub><br><br>
+      <strong>BASE</strong> 北京 · 海淀<br>
+      <strong>FOCUS</strong> 自动化仿真 / Agent harness / 工程工具<br>
+      <strong>STATUS</strong> <code>BUILDING</code><br>
+      <strong>ARCHIVE</strong> <a href="https://hab1na.github.io/">hab1na.github.io</a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub><code>TOOLKIT</code> Python · Rust · TypeScript · JavaScript · Node · C++ · MATLAB · Git · OpenFOAM</sub></p>
 
@@ -38,7 +54,7 @@
 |:--|:--|:--|
 | [**AutoFluid Simulation**](https://hab1na.github.io/#project-autofluid)<br><sub>让上百个喷注器构型自己跑完 CFD</sub> | [**AEGIS**](https://hab1na.github.io/#project-aegis)<br><sub>冻结权重，进化 harness</sub> | [**Cube Setlist Manager**](https://hab1na.github.io/#project-cube)<br><sub>把整场演出收进一块控制台</sub> |
 | [**Rocket Engine Design Review**](https://hab1na.github.io/#project-review)<br><sub>把液体火箭发动机装进一页笔记</sub> | [**dsh-solver-guard**](https://hab1na.github.io/#project-guard)<br><sub>六道门，让违规提交做不到</sub> | [**Web DAW**](https://hab1na.github.io/#project-daw)<br><sub>浏览器里的乐队排练室</sub> |
-|  | [**dsh-subagent-supervisor**](https://hab1na.github.io/#project-supervisor)<br><sub>主代理的监工台</sub> | [**毕业去向地图**](https://hab1na.github.io/#project-map)<br><sub>把一届人的去向钉在地图上</sub> |
+| [**空天运输飞行器概念方案**](https://hab1na.github.io/#aerospace)<br><sub>从概念方案到 CAD 渲染</sub> | [**dsh-subagent-supervisor**](https://hab1na.github.io/#project-supervisor)<br><sub>主代理的监工台</sub> | [**毕业去向地图**](https://hab1na.github.io/#project-map)<br><sub>把一届人的去向钉在地图上</sub> |
 
 ### 02 / SELECTED DOSSIERS
 
@@ -70,15 +86,17 @@
 
 ### 03 / TELEMETRY
 
-<sub>公开数据；仪表盘永远是暗的。连续性数据实时更新，其余是档案快照。</sub>
+<sub>2026.12 的档案快照；仪表盘永远是暗的。实时贡献见站点 <a href="https://hab1na.github.io/#activity">#activity</a>。</sub>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Hab1nA&amp;locale=zh_Hans&amp;background=0c1113&amp;border=3a403d&amp;stroke=3a403d&amp;ring=ff6a35&amp;fire=ff6a35&amp;currStreakNum=f1e6d2&amp;sideNums=f1e6d2&amp;currStreakLabel=63cdbd&amp;sideLabels=63cdbd&amp;dates=827c70&amp;border_radius=0&amp;card_width=400" width="400" alt="贡献连续记录">
+  <img src="assets/telemetry-streak.svg" width="400" alt="贡献快照 — 合计 1,927、当前连续 1 天、最长连续 31 天">
+  &nbsp;&nbsp;
   <img src="assets/telemetry-langs.svg" width="400" alt="主要语言分布 — JavaScript 6、Python 5、TypeScript 3、HTML 2、Rust 1">
 </p>
 
 <p align="center">
   <img src="assets/telemetry-index.svg" width="400" alt="公开档案索引 — 17 个项目、4 个方向、2022—2026">
+  &nbsp;&nbsp;
   <img src="assets/telemetry-note.svg" width="400" alt="Mission note — 权重决定潜力，harness 决定能力。">
 </p>
 

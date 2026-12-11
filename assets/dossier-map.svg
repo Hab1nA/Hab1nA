@@ -24,19 +24,19 @@
     <path d="M28 14V8H34"/><path d="M966 8H972V14"/>
   </g>
 
-  <text x="32" y="36" class="mono" font-size="10.5" letter-spacing="1.8" fill="#ff6a35">P-12</text>
-  <text x="94" y="36" class="mono" font-size="9" letter-spacing="1.9" fill="#827c70">WEB &amp; TOOLS</text>
-  <text x="966" y="36" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#bdb3a2">TEMPLATE / LIVE</text>
-  <circle cx="980" cy="32.5" r="2.6" fill="#63cdbd" class="led"/>
+  <text x="32" y="28" class="mono" font-size="10.5" letter-spacing="1.8" fill="#ff6a35">P-12</text>
+  <text x="94" y="28" class="mono" font-size="9" letter-spacing="1.9" fill="#827c70">WEB &amp; TOOLS</text>
+  <text x="966" y="28" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#bdb3a2">TEMPLATE / LIVE</text>
+  <circle cx="980" cy="25.5" r="2.6" fill="#63cdbd" class="led"/>
 
-  <text x="32" y="80" class="display" font-weight="800" font-size="30" letter-spacing="-.5" fill="#f1e6d2">毕业去向地图</text>
-  <text x="32" y="106" class="display" font-size="15" fill="#bdb3a2">把一张毕业去向表，变成</text>
-  <text x="32" y="124" class="display" font-size="15" fill="#bdb3a2">可部署的静态地图。</text>
+  <text x="32" y="72" class="display" font-weight="800" font-size="30" letter-spacing="-.5" fill="#f1e6d2">毕业去向地图</text>
+  <text x="32" y="98" class="display" font-size="15" fill="#bdb3a2">把一张毕业去向表，变成</text>
+  <text x="32" y="116" class="display" font-size="15" fill="#bdb3a2">可部署的静态地图。</text>
 
-  <rect x="32" y="133" width="74" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="40" y="148" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">JAVASCRIPT</text><rect x="113" y="133" width="50" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="121" y="148" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">STATIC</text><rect x="170" y="133" width="33" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="178" y="148" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">MIT</text>
-  <text x="966" y="149" text-anchor="end" class="display" font-size="21" fill="#ff6a35">↗</text>
+  <rect x="32" y="125" width="74" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="40" y="140" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">JAVASCRIPT</text><rect x="113" y="125" width="50" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="121" y="140" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">STATIC</text><rect x="170" y="125" width="33" height="19" fill="none" stroke="#f1e6d2" stroke-opacity=".22"/><text x="178" y="140" class="mono" font-size="9.2" letter-spacing="1" fill="#bdb3a2">MIT</text>
+  <text x="966" y="141" text-anchor="end" class="display" font-size="21" fill="#ff6a35">↗</text>
 
-  <line x1="620" y1="26" x2="620" y2="134" stroke="#f1e6d2" stroke-opacity=".12"/>
+  <line x1="620" y1="20" x2="620" y2="140" stroke="#f1e6d2" stroke-opacity=".12"/>
   <g>
     <g stroke="#63cdbd" stroke-opacity=".16">
       <path d="M680 50H930M680 80H930M680 110H930M700 50V130M760 50V130M820 50V130M880 50V130"/>

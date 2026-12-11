@@ -24,7 +24,7 @@
   <text x="16" y="105" class="mono" font-size="8" letter-spacing="1.4" fill="#827c70">PROJECTS</text>
   <text x="132" y="88" class="display" font-size="62" font-weight="800" letter-spacing="-2" fill="#ff6a35">04</text>
   <text x="132" y="105" class="mono" font-size="8" letter-spacing="1.4" fill="#827c70">DOMAINS</text>
-  <text x="248" y="84" class="display" font-size="38" font-weight="800" letter-spacing="-1" fill="#63cdbd">22—26</text>
+  <text x="248" y="88" class="display" font-size="38" font-weight="800" letter-spacing="-1" fill="#63cdbd">22—26</text>
   <text x="248" y="105" class="mono" font-size="8" letter-spacing="1.4" fill="#827c70">YEARS</text>
 
   <line x1="16" y1="122" x2="404" y2="122" stroke="#f1e6d2" stroke-opacity=".14"/>
