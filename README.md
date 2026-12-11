@@ -48,7 +48,7 @@
 
 ### 01 / AEROSPACE
 
-<sub>把飞行器，当成一个系统来学。</sub>
+<sub>把飞行器，当成一个系统来学</sub>
 
 <table align="center">
   <tr>
@@ -75,7 +75,7 @@
 
 ### 02 / SELECTED DOSSIERS
 
-<sub>四个正在运行的系统。完整索引在下面。</sub>
+<sub>四个正在运行的系统</sub>
 
 <p align="center">
   <a href="https://hab1na.github.io/#project-autofluid">
@@ -103,7 +103,7 @@
 
 ### 03 / TELEMETRY
 
-<sub>2026.12 的档案快照；仪表盘永远是暗的。实时贡献见站点 <a href="https://hab1na.github.io/#activity">#activity</a>。</sub>
+<sub>2026.12 的档案快照；实时贡献见站点 <a href="https://hab1na.github.io/#activity">#activity</a>。</sub>
 
 <p align="center">
   <img src="assets/telemetry-streak.svg" width="400" alt="贡献快照 — 合计 1,927、当前连续 1 天、最长连续 31 天">
@@ -121,7 +121,7 @@
 
 ### 04 / CONTRIBUTION SKYLINE
 
-<sub>过去 12 个月的提交，长成一座城。每天 03:00 CST 自动重绘。</sub>
+<sub>过去 12 个月的提交，长成一座城</sub>
 
 <p align="center">
   <img src="profile-3d-contrib/skyline.svg" width="100%" alt="过去 12 个月的 3D 贡献天际线">
@@ -159,20 +159,20 @@
 | P-17 | **Ebook Reader**<br><sub>Web 与工具 · Live</sub> | [页面](https://hab1na.github.io/EbookReader/) · [目录](https://github.com/Hab1nA/Hab1nA.github.io/tree/main/EbookReader) |
 
 
-<sub>许可证以各仓库为准；AEGIS 为 Proprietary（源码公开），部分公开仓库未附 LICENSE。</sub>
+<sub>许可证以各仓库为准。</sub>
 
 </details>
 
 ### 06 / OFF-DUTY
 
-<sub>轨道之外：肩背键盘、KSP，以及一些不务正业的轨道练习。</sub>
+<sub>轨道之外：肩背键盘、KSP，以及一些不务正业的练习。</sub>
 
 <p align="center">
   <img src="https://hab1na.github.io/assets/ksp/ksp-orbit.jpg" width="400" alt="KSP 轨道截图">
   <img src="https://hab1na.github.io/assets/ksp/ksp-burn.jpg" width="400" alt="KSP 点火截图">
 </p>
 
-<p align="center"><sub>KSP / orbital practice — 不是项目，只是业余时间的轨道练习。</sub></p>
+<p align="center"><sub>You can always find me in Kerbal Space Program</sub></p>
 
 <details>
 <summary><b>EN / MISSION BRIEF</b></summary>
